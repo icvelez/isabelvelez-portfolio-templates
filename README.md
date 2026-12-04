@@ -19,7 +19,5 @@ In Telling Stories with Data, I'm interested in learning more about how I can be
 
 ## Final Project
 1. [Part I](final-project-part-one)
-2. [Part II - IN PROGRESS](final-project-part-two)
-3. [Part III IN PROGRESS](final-project-part-three)
-
-## Other Data Visualizations: [Data Viz Examples](dataviz-examples)
+2. [Part II](final-project-part-two)
+3. [Part III](final-project-part-three)
