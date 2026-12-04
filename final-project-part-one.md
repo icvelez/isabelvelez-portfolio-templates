@@ -1,4 +1,4 @@
-| [Home Page](https://icvelez.github.io/isabelvelez-portfolio-templates/) | [Assignment #1 - Visualizing Government Debt](assignment-1) | [Makeover Monday](makeover-monday.html) | [Final Project I](final-project-part-one) | [Final Project II](final-project-part-two) | [Final Project III](final-project-part-three) | [Data Viz Examples](dataviz-examples) 
+| [Home Page](https://icvelez.github.io/isabelvelez-portfolio-templates/) | [Assignment #1 - Visualizing Government Debt](assignment-1) | [Makeover Monday](makeover-monday.html) | [Final Project I](final-project-part-one) | [Final Project II](final-project-part-two) | [Final Project III](final-project-part-three) 
 
 # Outline
 Inaccessibility to education has historically continued to be an issue for women in Latin America. Systemic barriers related to geographic location, race, and socioeconomic status have all contributed to unequal access to educational opportunities. 
