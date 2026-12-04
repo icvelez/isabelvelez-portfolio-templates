@@ -44,10 +44,10 @@ For a second part of the project, I would like to incorporate datasets on unpaid
 Ultimately, my goal is for the takeaway to be that educational progress does not necessarily always translate into economic equality, despite the assumption that it does. This is because it is much more complex and multifaceted than that.
 
 # Initial Sketches
-<div class='tableauPlaceholder' id='viz1795055763898' style='position: relative'><noscript><a href='#'><img alt='Women out-study men in triple the number of Latin American countries since 1990Women&#39;s average years of schooling as a share of men&#39;s, ordered by 2021 value.  ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;co&#47;countriesandeducation&#47;Sheet1&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='countriesandeducation&#47;Sheet1' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;co&#47;countriesandeducation&#47;Sheet1&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /><param name='filter' value='publish=yes' /></object></div>
+<div class='tableauPlaceholder' id='viz1796257586609' style='position: relative'><noscript><a href='#'><img alt='Women out-studied men in 9 Latin American countries in 2021—three times as many as in 1990Women&#39;s average years of schooling as a ratio of men&#39;s, ordered by 2021 value.  ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Wo&#47;Womenoutstudymendumbbellplot&#47;Sheet1&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='Womenoutstudymendumbbellplot&#47;Sheet1' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Wo&#47;Womenoutstudymendumbbellplot&#47;Sheet1&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /><param name='filter' value='publish=yes' /></object></div>
 
 <script type='text/javascript'>
-  var divElement = document.getElementById('viz1795055763898');
+  var divElement = document.getElementById('viz1796257586609');
   var vizElement = divElement.getElementsByTagName('object')[0];
   vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';
   var scriptElement = document.createElement('script');
@@ -55,19 +55,20 @@ Ultimately, my goal is for the takeaway to be that educational progress does not
   vizElement.parentNode.insertBefore(scriptElement, vizElement);
 </script>
 
-<div class='tableauPlaceholder' id='viz1795055891037' style='position: relative'><noscript><a href='#'><img alt='Even in Latin American countries where women out-study men, an income gap still remainsWomen&#39;s estimated income as a share of men&#39;s from 1990 to 2021.  ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;co&#47;countriesandeducation&#47;Sheet2&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='countriesandeducation&#47;Sheet2' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;co&#47;countriesandeducation&#47;Sheet2&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /><param name='filter' value='publish=yes' /></object></div>
+<div class='tableauPlaceholder' id='viz1796257634042' style='position: relative'><noscript><a href='#'><img alt='Even in Latin American countries where women out-study men, an income gap still remainsWomen&#39;s estimated income as a ratio of men&#39;s from 1990 to 2021.  ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;In&#47;Incomegapremains&#47;Sheet2&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='Incomegapremains&#47;Sheet2' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;In&#47;Incomegapremains&#47;Sheet2&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /><param name='filter' value='publish=yes' /></object></div>
 
 <script type='text/javascript'>
-  var divElement = document.getElementById('viz1795055891037');
+  var divElement = document.getElementById('viz1796257634042');
   var vizElement = divElement.getElementsByTagName('object')[0];
   vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';
   var scriptElement = document.createElement('script');
   scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
   vizElement.parentNode.insertBefore(scriptElement, vizElement);
 </script>
-
 
 I’ve created these visualizations with a dataset from Kaggle (first link below). I plan to use this to set up the first part of my story– that educational progress alone has not helped bridge the gap between income levels among men and women in Latin America. 
+
+## NOTE: These visualizations are not originals, and these are updated versions reflected in Part III. This is because I overwrote and then accidentally deleted the original workbooks while revising them, and I wasn't able to recover them. In the earlier versions, my reference lines are solid, the axes include percentages, and the graph does not extend as far so the reference lines look more like boundary lines. In the dumbbell plot, 1990 is the color gray before I changed to orange. 
 
 # The Data
 1.[Latin America Gender Statistics - inequalities](https://www.kaggle.com/datasets/natalyreguerin/latin-america-gender-statistics)
