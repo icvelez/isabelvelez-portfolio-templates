@@ -60,6 +60,9 @@ scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
 vizElement.parentNode.insertBefore(scriptElement, vizElement);
 </script>
 
+## NOTE
+**These visualizations are not originals, and these are updated versions reflected in Part III. This is because I overwrote and then accidentally deleted the original workbooks while revising them, and I wasn't able to recover them. In the earlier versions, my reference lines are solid, the axes include percentages, and the graph does not extend as far so the reference lines look more like boundary lines. In the dumbbell plot, 1990 is the color gray before I changed to orange.** 
+
 ## Target audience
 My target audience is policymakers or people who are able to call to action in a way that draws attention, and who are also able to take tangible steps from there on. Since it is difficult to get into contact with policymakers, I interviewed fellow classmates at the policy school-- a second year MISM student and a second year PPM-DA. 
 
