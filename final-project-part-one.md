@@ -68,7 +68,7 @@ Ultimately, my goal is for the takeaway to be that educational progress does not
 
 I’ve created these visualizations with a dataset from Kaggle (first link below). I plan to use this to set up the first part of my story– that educational progress alone has not helped bridge the gap between income levels among men and women in Latin America. 
 
-## NOTE: These visualizations are not originals, and these are updated versions reflected in Part III. This is because I overwrote and then accidentally deleted the original workbooks while revising them, and I wasn't able to recover them. In the earlier versions, my reference lines are solid, the axes include percentages, and the graph does not extend as far so the reference lines look more like boundary lines. In the dumbbell plot, 1990 is the color gray before I changed to orange. 
+**NOTE: These visualizations are not originals, and these are updated versions reflected in Part III. This is because I overwrote and then accidentally deleted the original workbooks while revising them, and I wasn't able to recover them. In the earlier versions, my reference lines are solid, the axes include percentages, and the graph does not extend as far so the reference lines look more like boundary lines. In the dumbbell plot, 1990 is the color gray before I changed to orange.**
 
 # The Data
 1.[Latin America Gender Statistics - inequalities](https://www.kaggle.com/datasets/natalyreguerin/latin-america-gender-statistics)
