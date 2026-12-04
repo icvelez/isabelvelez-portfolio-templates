@@ -1,5 +1,4 @@
-| [Home Page](https://icvelez.github.io/isabelvelez-portfolio-templates/) | [Assignment #1 - Visualizing Government Debt](assignment-1) | [Makeover Monday](makeover-monday.html) | [Final Project I](final-project-part-one) | [Final Project II](final-project-part-two) | [Final Project III](final-project-part-three) | [Data Viz Examples](dataviz-examples) 
-
+| [Home Page](https://icvelez.github.io/isabelvelez-portfolio-templates/) | [Assignment #1 - Visualizing Government Debt](assignment-1) | [Makeover Monday](makeover-monday.html) | [Final Project I](final-project-part-one) | [Final Project II](final-project-part-two) | [Final Project III](final-project-part-three) 
 # Wireframes / storyboards
 
 Context: I grew up in Guatemala, where educational attainment is low and women have significantly less economic and social opportunities. The income gap in particular, is disparate. I was curious about how much of this could be explained by education, but decided to focus on Latin America because Guatemala’s education system is exceptionally bad and not a usual case. 
