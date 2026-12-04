@@ -1,7 +1,7 @@
 | [Home Page](https://icvelez.github.io/isabelvelez-portfolio-templates/) | [Assignment #1 - Visualizing Government Debt](assignment-1) | [Makeover Monday](makeover-monday.html) | [Final Project I](final-project-part-one) | [Final Project II](final-project-part-two) | [Final Project III](final-project-part-three) | [Data Viz Examples](dataviz-examples) 
 
 # Part 3: Final Story  
-## [Education has improved in Latin America. Why hasn’t economic equality for women?](https://carnegiemellon.shorthandstories.com/economic-equality-in-latin-america/index.html)   
+## Shorthand link: [Education has improved in Latin America. Why hasn’t economic equality for women?](https://carnegiemellon.shorthandstories.com/economic-equality-in-latin-america/index.html)   
 
 ## Recap: Why this topic?
 I grew up in Guatemala, where educational attainment is low and women have significantly fewer economic and social opportunities. Many of these disparities are interconnected and influenced by systemic factors such as income, location, and ethnicity. 
