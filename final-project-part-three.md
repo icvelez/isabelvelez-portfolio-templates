@@ -8,7 +8,7 @@ I grew up in Guatemala, where educational attainment is low and women have signi
 
 In this case, I was particularly interested in exploring the economic disparity between men and women. I thought about Guatemala, where girls are often expected to leave school to help their families with caregiving. However, I wanted to go beyond Guatemala and explore how much of the economic disparity between men and women could be explained by educational attainment, which has improved across the region over the years.
 
-## Women out-study men in 9 Latin American countries
+## Women out-study men in 9 Latin American countries.
 
 <div class='tableauPlaceholder' id='viz1796257586609' style='position: relative'><noscript><a href='#'><img alt='Women out-studied men in 9 Latin American countries in 2021—three times as many as in 1990Women&#39;s average years of schooling as a ratio of men&#39;s, ordered by 2021 value.  ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Wo&#47;Womenoutstudymendumbbellplot&#47;Sheet1&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='Womenoutstudymendumbbellplot&#47;Sheet1' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Wo&#47;Womenoutstudymendumbbellplot&#47;Sheet1&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /><param name='filter' value='publish=yes' /></object></div>
 
@@ -25,7 +25,7 @@ As of 2021, women have surpassed men in terms of educational attainment: in 9 La
 
 We can also see that women's education as a ratio of men's has generally increased over time, meaning educational attainment has improved. However, there are some exceptions, including Uruguay, Brazil, Chile, Honduras, and El Salvador, where women's educational attainment has decreased relative to men's since 1990.
 
-## In five of these countries, an income gap still remains
+## In five of these countries, an income gap still remains.
 
 <div class='tableauPlaceholder' id='viz1796257634042' style='position: relative'><noscript><a href='#'><img alt='Even in Latin American countries where women out-study men, an income gap still remainsWomen&#39;s estimated income as a ratio of men&#39;s from 1990 to 2021.  ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;In&#47;Incomegapremains&#47;Sheet2&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='Incomegapremains&#47;Sheet2' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;In&#47;Incomegapremains&#47;Sheet2&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /><param name='filter' value='publish=yes' /></object></div>
 
@@ -79,7 +79,7 @@ Lastly, I looked at unpaid labor. Even in countries where women surpass men in e
 
 On average, they spend about 2.3 times the amount that men do on unpaid labor daily.
 
-## Call to action: Call to action: For policymakers and others involved in the policy sphere
+## Call to action: For policymakers and others involved in the policy sphere
 
 1. **Redistribute unpaid caregiving**
   - National paid parental leave, including a non-transferable portion reserved for fathers (ILO, 2025) - generally very short in Latin America
@@ -96,7 +96,7 @@ If women continue to be disproportionately responsible for unpaid care work, the
 The goal should be to change how responsibilities expected of women are distributed in the first place. Educational attainment is not enough, because policymakers must also recognize and address the fact that the conditions under which women participate in the economy are unequal to begin with. 
 
 # Changes since Part II
-1. **Audience and narrowing my focus**
+1. ## Audience and narrowing my focus**
 
 I initially identified policymakers and people involved in the policy sphere as my target audience. After my interviews in Part II, I decided to get additional feedback on my visualizations from coworkers, family, and friends. Getting opinions from people beyond the classroom was helpful in thinking about how someone unfamiliar with the data might interpret my graphs.
 
@@ -104,7 +104,7 @@ I also considered the organizations behind my data sources. My dataset from Kagg
 
 Speaking with someone in my target audience also helped me narrow my call to action. My interviewee, a former program director for an NGO in Latin America, informed me that my project was quite similar to policy suggestions they had previously proposed, many of which I brought up during our conversation. We spoke because I had a question in mind, which was that policies can be put in place, but how can they challenge or change long-standing social expectations and norms? This confirmed my pivot toward policies that address the unequal distribution of unpaid labor and the expectations surrounding caregiving.
    
-3. **Design decisions and feedback**
+3. ## Design decisions and feedback
 
 I implemented several suggestions from class, including making the ratio aspect of my visualizations more explicit in the titles and axes and simplifying some of my titles. I also changed some of my color choices, such as changing 1990 from gray to orange so that it wouldn't look like part of the bars in my dumbbell plots. Other feedback helped me make smaller stylistic changes, such as using a dotted line to make the reference line clearer and extending the axes and graph space so that the reference line didn't look like a boundary.
 
