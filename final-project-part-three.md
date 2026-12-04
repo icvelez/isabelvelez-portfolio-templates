@@ -96,7 +96,7 @@ If women continue to be disproportionately responsible for unpaid care work, the
 The goal should be to change how responsibilities expected of women are distributed in the first place. Educational attainment is not enough, because policymakers must also recognize and address the fact that the conditions under which women participate in the economy are unequal to begin with. 
 
 # Changes since Part II
-1. ## Audience and narrowing my focus
+## Audience and narrowing my focus
 
 I initially identified policymakers and people involved in the policy sphere as my target audience. After my interviews in Part II, I decided to get additional feedback on my visualizations from coworkers, family, and friends. Getting opinions from people beyond the classroom was helpful in thinking about how someone unfamiliar with the data might interpret my graphs.
 
@@ -104,7 +104,7 @@ I also considered the organizations behind my data sources. My dataset from Kagg
 
 Speaking with someone in my target audience also helped me narrow my call to action. My interviewee, a former program director for an NGO in Latin America, informed me that my project was quite similar to policy suggestions they had previously proposed, many of which I brought up during our conversation. We spoke because I had a question in mind, which was that policies can be put in place, but how can they challenge or change long-standing social expectations and norms? This confirmed my pivot toward policies that address the unequal distribution of unpaid labor and the expectations surrounding caregiving.
    
-3. ## Design decisions and feedback
+## Design decisions and feedback
 
 I implemented several suggestions from class, including making the ratio aspect of my visualizations more explicit in the titles and axes and simplifying some of my titles. I also changed some of my color choices, such as changing 1990 from gray to orange so that it wouldn't look like part of the bars in my dumbbell plots. Other feedback helped me make smaller stylistic changes, such as using a dotted line to make the reference line clearer and extending the axes and graph space so that the reference line didn't look like a boundary.
 
