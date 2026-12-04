@@ -96,7 +96,7 @@ If women continue to be disproportionately responsible for unpaid care work, the
 The goal should be to change how responsibilities expected of women are distributed in the first place. Educational attainment is not enough, because policymakers must also recognize and address the fact that the conditions under which women participate in the economy are unequal to begin with. 
 
 # Changes since Part II
-1. ## Audience and narrowing my focus**
+1. ## Audience and narrowing my focus
 
 I initially identified policymakers and people involved in the policy sphere as my target audience. After my interviews in Part II, I decided to get additional feedback on my visualizations from coworkers, family, and friends. Getting opinions from people beyond the classroom was helpful in thinking about how someone unfamiliar with the data might interpret my graphs.
 
