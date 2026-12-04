@@ -86,7 +86,8 @@ On average, they spend about 2.3 times the amount that men do on unpaid labor da
   - Affordable childcare and eldercare programs: An example to follow is Uruguay's National Integrated Care System (Fernandez, 2025)
 Address workplace inequalities
 
-3. **Address workplace inequalities**
+
+2. **Address workplace inequalities**
   - Stronger protections for employees who take parental leave, and who return from leave - Combat motherhood wage penalties, for instance (Villanueva and Lin, 2020).
   - Prohibiting salary-history questions
   - Mandatory employer reporting and pay-equity audits
